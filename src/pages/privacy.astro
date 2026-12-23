@@ -54,6 +54,16 @@ const sections = [
     ],
   },
   {
+    title: 'Avisos en tu dispositivo',
+    body: 'Son opcionales y del Plan Pro. Si los activas, la app web te avisa de pagos fijos, presupuestos, tu resumen semanal o el cierre de tu caja, según tu tipo de cuenta.',
+    items: [
+      'Guardamos la dirección de envío que genera tu navegador, tu zona horaria y qué avisos elegiste.',
+      'El aviso puede mostrar el nombre de un comercio, una persona o una categoría, nunca montos, y puede verse en tu pantalla bloqueada.',
+      'Llega cifrado a través del servicio de notificaciones de tu navegador (Google, Apple, Mozilla o Microsoft).',
+      'Puedes apagarlos cuando quieras; al cerrar sesión se retiran de ese dispositivo.',
+    ],
+  },
+  {
     title: 'Grupo familiar',
     body: 'Es una función opcional para cuentas de tipo Individuo: un administrador y hasta 5 miembros invitados. Nada se comparte sin que cada miembro lo acepte expresamente al unirse.',
     items: [
@@ -87,6 +97,7 @@ const sections = [
       'Google: procesa el contenido de la alerta con Gemini para extraer la transacción; aloja nuestro servidor (Google Cloud); y, si conectas Gmail, gestiona la autorización OAuth y las notificaciones de correos nuevos.',
       'Neon: aloja nuestra base de datos (sobre infraestructura de Amazon Web Services).',
       'Resend: envía los correos operativos de la plataforma (verificación de cuenta, restablecer contraseña, invitaciones al grupo familiar y avisos de reconexión de Gmail).',
+      'Servicio de notificaciones de tu navegador (Google, Apple, Mozilla o Microsoft): solo si activas los avisos, recibe la dirección de envío y el aviso cifrado para entregarlo en tu dispositivo.',
     ],
   },
   {
@@ -114,9 +125,11 @@ const sections = [
     items: [
       'Contenido de correos: no se conserva. Se elimina al terminar la extracción (o, en la importación de historial, al confirmar o descartar).',
       'Registro de correos procesados (remitente, fecha y estado, sin contenido): hasta 1 año.',
+      'Registro de avisos enviados: hasta 90 días.',
       'Tus movimientos, cuentas y perfil: mientras tu cuenta esté activa.',
       'Al eliminar tu cuenta desde la app, cerramos tu acceso de inmediato, revocamos tus sesiones y te retiramos de tu grupo familiar. Hoy la eliminación es lógica: los registros de la cuenta se conservan en nuestra base de datos y todavía no contamos con un proceso de supresión definitiva.',
       'Al desconectar el reenvío se elimina tu dirección de reenvío y el registro de correos procesados. Al desconectar Gmail se elimina la conexión guardada; el registro de correos procesados sigue el plazo de 1 año.',
+      'Al eliminar tu cuenta sí borramos tus dispositivos suscritos, tus preferencias de avisos y el registro de avisos enviados.',
     ],
   },
   {
@@ -125,7 +138,7 @@ const sections = [
     items: [
       'Acceso: desde la app puedes ver todos tus movimientos y exportarlos a CSV.',
       'Rectificación: puedes editar tus movimientos, categorías, cuentas y tu nombre desde la app.',
-      'Revocación: puedes desconectar el correo o la conexión con Gmail, retirar el permiso de notificaciones en Android y salir de un grupo familiar.',
+      'Revocación: puedes desconectar el correo o la conexión con Gmail, retirar el permiso de notificaciones en Android, apagar los avisos y salir de un grupo familiar.',
       'Cancelación: puedes eliminar tu cuenta desde la app, con el alcance explicado en la sección anterior.',
       'Puedes reclamar ante la Autoridad Nacional de Protección de Datos Personales (ANPD) del MINJUS.',
     ],
@@ -144,7 +157,7 @@ const sections = [
 >
   <Header />
   <main>
-    <LegalPage title="Privacidad y datos" lastUpdated="septiembre 2026" sections={sections} />
+    <LegalPage title="Privacidad y datos" lastUpdated="diciembre 2026" sections={sections} />
   </main>
   <Footer />
 </BaseLayout>
